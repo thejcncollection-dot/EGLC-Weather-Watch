@@ -1,8 +1,1 @@
-<html>
-<head><title>502 Bad Gateway</title></head>
-<body>
-<center><h1>502 Bad Gateway</h1></center>
-<hr><center>Microsoft-Azure-Application-Gateway/v2</center>
-</body>
-</html>
-METAR EGLC 011820Z AUTO 20011KT 170V230 9999 -RA BKN011 13/11 Q1018
+METAR EGLC 011850Z 21012KT 9999 BKN009 OVC011 13/11 Q1018
