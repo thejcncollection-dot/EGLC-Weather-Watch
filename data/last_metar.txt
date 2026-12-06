@@ -1,1 +1,8 @@
-METAR EGLC 061950Z AUTO 07005KT 9999 SCT019 OVC027 09/06 Q1041
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>Microsoft-Azure-Application-Gateway/v2</center>
+</body>
+</html>
+METAR EGLC 062020Z AUTO 07004KT 9999 FEW019 OVC026 09/06 Q1041
