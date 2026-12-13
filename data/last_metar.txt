@@ -1,1 +1,8 @@
-METAR EGLC 131550Z AUTO 24009KT 210V270 9999 NCD 09/05 Q1019
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>Microsoft-Azure-Application-Gateway/v2</center>
+</body>
+</html>
+METAR EGLC 131650Z AUTO 24008KT 210V280 9999 NCD 09/05 Q1020
